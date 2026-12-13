@@ -1,0 +1,1 @@
+﻿# EMCL-Linux  Electron build of EMCL for Linux.  Built from the same current Electron source as the Windows release, including holiday pages, holiday images, personalization, mod management, Forge + OptiFine and Fabric API support.  See `.github/workflows/platforms.yml` for the platform CI build.
